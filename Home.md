@@ -10,7 +10,7 @@
 * [[Определение положения контейнера на пути|Locating]] ✔
 * [[Типы транзакций|Transactions]] ✔
 * [[Резервирование РА|Reservation]] ✔
-* [[Типы ресурсных активов|Infrastructure] ✔
+* [[Типы ресурсных активов|Infrastructure]] ✔
 * [[Input|Input]] ✔
 * [[Output|Output]] ✔
 * [[Запросы к внешнему API|External API]] ✔
